@@ -28,7 +28,7 @@ Then add your API Keys
 If you run into issues acquiring the necessary API keys due to any restrictions (ex. corporate policy), contact your LangChain representative and we'll find a work-around!
 
 ### 2. Install dependencies
-Ensure you have Node.js (v20+) and pnpm installed:
+Ensure you have Node.js (v22.9.0 or later) and pnpm installed:
 ```bash
 # Install pnpm if you haven't already
 npm install -g pnpm
