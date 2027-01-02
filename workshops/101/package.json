@@ -53,7 +53,7 @@
     "overrides": {
       "axios@<1.20.0": "1.22.0",
       "follow-redirects@<1.16.2": "1.16.2",
-      "tar": "8.2.1",
+      "tar": "8.2.2",
       "typeorm>glob@10.5.0": "15.0.14",
       "glob@15.0.14>minimatch@<11.0.10": "11.0.25",
       "langsmith": ">=0.8.4",
